@@ -20,7 +20,7 @@ repositories {
 dependencies {
 
     testImplementation 'org.testng:testng:6.9.10'
-
+    testImplementation 'com.fasterxml.jackson.core:jackson-databind:2.14.2'
     // https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
     implementation 'org.seleniumhq.selenium:selenium-java:4.21.0'
 

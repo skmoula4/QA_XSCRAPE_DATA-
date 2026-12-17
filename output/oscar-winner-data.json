@@ -1,0 +1,211 @@
+[ {
+  "epochTime" : 1797489135,
+  "year" : 2015,
+  "title" : "Spotlight",
+  "nomination" : 6,
+  "awards" : 2,
+  "isWinner" : true
+}, {
+  "epochTime" : 1797489135,
+  "year" : 2015,
+  "title" : "Mad Max: Fury Road",
+  "nomination" : 10,
+  "awards" : 6,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489135,
+  "year" : 2015,
+  "title" : "The Revenant",
+  "nomination" : 12,
+  "awards" : 3,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489135,
+  "year" : 2015,
+  "title" : "Bridge of Spies",
+  "nomination" : 6,
+  "awards" : 1,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489135,
+  "year" : 2015,
+  "title" : "The Big Short",
+  "nomination" : 5,
+  "awards" : 1,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489138,
+  "year" : 2014,
+  "title" : "Birdman",
+  "nomination" : 9,
+  "awards" : 4,
+  "isWinner" : true
+}, {
+  "epochTime" : 1797489138,
+  "year" : 2014,
+  "title" : "The Grand Budapest Hotel",
+  "nomination" : 9,
+  "awards" : 4,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489138,
+  "year" : 2014,
+  "title" : "Whiplash",
+  "nomination" : 5,
+  "awards" : 3,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489138,
+  "year" : 2014,
+  "title" : "The Imitation Game",
+  "nomination" : 8,
+  "awards" : 1,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489138,
+  "year" : 2014,
+  "title" : "American Sniper",
+  "nomination" : 6,
+  "awards" : 1,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489140,
+  "year" : 2013,
+  "title" : "12 Years a Slave",
+  "nomination" : 9,
+  "awards" : 3,
+  "isWinner" : true
+}, {
+  "epochTime" : 1797489140,
+  "year" : 2013,
+  "title" : "Gravity",
+  "nomination" : 10,
+  "awards" : 7,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489140,
+  "year" : 2013,
+  "title" : "Dallas Buyers Club",
+  "nomination" : 6,
+  "awards" : 3,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489140,
+  "year" : 2013,
+  "title" : "Frozen",
+  "nomination" : 2,
+  "awards" : 2,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489141,
+  "year" : 2013,
+  "title" : "The Great Gatsby",
+  "nomination" : 2,
+  "awards" : 2,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489143,
+  "year" : 2012,
+  "title" : "Argo",
+  "nomination" : 7,
+  "awards" : 3,
+  "isWinner" : true
+}, {
+  "epochTime" : 1797489143,
+  "year" : 2012,
+  "title" : "Life of Pi",
+  "nomination" : 11,
+  "awards" : 4,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489143,
+  "year" : 2012,
+  "title" : "Les Misérables",
+  "nomination" : 8,
+  "awards" : 3,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489143,
+  "year" : 2012,
+  "title" : "Lincoln",
+  "nomination" : 12,
+  "awards" : 2,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489143,
+  "year" : 2012,
+  "title" : "Django Unchained",
+  "nomination" : 5,
+  "awards" : 2,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489145,
+  "year" : 2011,
+  "title" : "The Artist",
+  "nomination" : 10,
+  "awards" : 5,
+  "isWinner" : true
+}, {
+  "epochTime" : 1797489145,
+  "year" : 2011,
+  "title" : "Hugo",
+  "nomination" : 11,
+  "awards" : 5,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489146,
+  "year" : 2011,
+  "title" : "The Iron Lady",
+  "nomination" : 2,
+  "awards" : 2,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489146,
+  "year" : 2011,
+  "title" : "The Descendants",
+  "nomination" : 5,
+  "awards" : 1,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489146,
+  "year" : 2011,
+  "title" : "The Girl with the Dragon Tattoo",
+  "nomination" : 5,
+  "awards" : 1,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489148,
+  "year" : 2010,
+  "title" : "The King's Speech",
+  "nomination" : 12,
+  "awards" : 4,
+  "isWinner" : true
+}, {
+  "epochTime" : 1797489148,
+  "year" : 2010,
+  "title" : "Inception",
+  "nomination" : 8,
+  "awards" : 4,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489148,
+  "year" : 2010,
+  "title" : "The Social Network",
+  "nomination" : 8,
+  "awards" : 3,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489148,
+  "year" : 2010,
+  "title" : "The Fighter",
+  "nomination" : 7,
+  "awards" : 2,
+  "isWinner" : false
+}, {
+  "epochTime" : 1797489148,
+  "year" : 2010,
+  "title" : "Toy Story 3",
+  "nomination" : 5,
+  "awards" : 2,
+  "isWinner" : false
+} ]
